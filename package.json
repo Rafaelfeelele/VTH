@@ -1,0 +1,17 @@
+{
+  "name": "bot-sorteio-discord",
+  "version": "1.0.0",
+  "description": "Bot do Discord para gerenciar inscrições em sorteios",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js",
+    "clear": "node clear-commands.js"
+  },
+  "keywords": ["discord", "bot", "sorteio", "raffle"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.24.1"
+  }
+}
